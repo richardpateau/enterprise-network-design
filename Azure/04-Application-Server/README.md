@@ -1,10 +1,6 @@
-# 04 – Hybrid Application Server (Apache on Azure Linux)
+# 04 - Hybrid Application Server (Apache on Azure Linux)
 
-Deployment, private network configuration, Apache web server hosting, and hybrid connectivity validation for the `MERIDIAN-AZ-WEB01` workload.
-
----
-
-## Executive Summary
+## Summary
 
 `MERIDIAN-AZ-WEB01` represents the cloud-hosted workload tier of the Meridian Financial Services hybrid environment. Deployed into the dedicated `Azure-Apps` subnet, the server is architected strictly as an **internal private workload with zero public IP addresses**. 
 
