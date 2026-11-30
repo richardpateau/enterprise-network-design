@@ -157,4 +157,3 @@ The `GatewaySubnet` is dedicated exclusively to the Azure Virtual Network Gatewa
 
 Continue to the site-to-site VPN implementation to see how `GatewaySubnet` connects Azure to the on-premises Cisco ASA firewall pair:
 - **[03 – Site-to-Site VPN](../03-Site-to-Site-VPN/)** – Azure VPN Gateway, Local Network Gateway, IPsec/IKEv2 parameters, and Cisco ASA VTI integration.
-```
