@@ -119,6 +119,8 @@ https://github.com/user-attachments/assets/e9331150-ea8c-4248-ac42-2fe628bdeb34
 
 Web application delivery was validated by accessing `http://10.200.10.4` from an on-premises workstation browser over the VPN:
 
+![VM Network Security Group](screenshots/azure-web-page.png)
+
 * **Observation:** The browser successfully negotiated the TCP three-way handshake over port 80 and rendered the custom Meridian Financial Services application landing page.
 * **Evidence:**
 
