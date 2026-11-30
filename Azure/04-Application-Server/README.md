@@ -10,31 +10,7 @@ All management (SSH) and application (HTTP) traffic flows exclusively over the s
 
 ## Network Placement & Architecture
 
-```text
-[ Meridian Enterprise Network ] (10.0.0.0/8)
-              │
-              │  Site-to-Site IPsec VPN (IKEv2 / ESP)
-              ▼
-[ Azure Virtual Network Gateway ] (Microsoft-Azure-VGW)
-              │
-              │  GatewaySubnet (10.200.255.0/27)
-              ▼
-[ Meridian-Azure-VNet ] (10.200.0.0/16)
-              │
-              ▼
-[ Azure-Apps Subnet ] (10.200.10.0/24)
-              │
-              ▼
-┌──────────────────────────────────────────────┐
-│             MERIDIAN-AZ-WEB01                │
-│             IP: 10.200.10.4                  │
-│       NIC: Meridian-AZ-WEB01-nsg             │
-│                                              │
-│  • Port 22/TCP: Private Administrative SSH   │
-│  • Port 80/TCP: Internal Apache Web Service  │
-│  • Public IP: None (Strictly Isolated)       │
-└──────────────────────────────────────────────┘
-```
+![VM Networking Overview](screenshots/application-server-draw-io.png)
 
 ---
 
