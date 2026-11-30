@@ -44,7 +44,7 @@ IP Version:     IPv4
 Routing Preference: Microsoft Network
 ```
 
-![NAT Gateway Outbound IP](screenshots/nat-gateway-outbound-ip.png)
+![NAT Gateway Outbound IP](screenshots/nat-public-ip.png)
 
 ---
 
