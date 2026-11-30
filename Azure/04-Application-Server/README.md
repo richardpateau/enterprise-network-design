@@ -104,6 +104,7 @@ Administrative access was validated using SSH key-based authentication targeted 
 ```bash
 ssh -i ~/.ssh/Meridian-AZ-WEB01_key.pem meridianadmin@10.200.10.4
 ```
+![VM Network Security Group](screenshots/ssh-command.png)
 
 * **Observation:** The SSH session successfully connected without requiring bastion hosts, public jumpboxes, or public IP addresses.
 * **Evidence:**
