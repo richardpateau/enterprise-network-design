@@ -1,7 +1,3 @@
-Here is the consolidated, unified **`README.md`** combining your virtual machine provisioning, network security group rules, Apache configuration, and verification evidence into a single comprehensive documentation file.
-
----
-
 # 04 – Hybrid Application Server (Apache on Azure Linux)
 
 Deployment, private network configuration, Apache web server hosting, and hybrid connectivity validation for the `MERIDIAN-AZ-WEB01` workload.
