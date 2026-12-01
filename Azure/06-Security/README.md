@@ -8,17 +8,7 @@ Defense-in-depth architecture, Network Security Group (NSG) traffic enforcement,
 
 The security architecture of the Meridian Financial Services Azure environment enforces a multi-layered **Defense-in-Depth** model spanning network isolation, compute hardware attestation, platform governance, and continuous posture monitoring:
 
-```text
-┌────────────────────────────────────────────────────────────────────────┐
-│                   MERIDIAN HYBRID DEFENSE-IN-DEPTH                     │
-├─────────────────────────┬──────────────────────────────────────────────┤
-│ 1. Network Boundary     │ Zero Public IPs, Site-to-Site IPsec VPN only │
-│ 2. Traffic Filtering    │ NSG default-deny, RFC 1918 restricted ingress │
-│ 3. Compute Hardening    │ Gen 2 Trusted Launch (Secure Boot, vTPM)     │
-│ 4. Platform Governance  │ Resource Group Delete Locks                  │
-│ 5. Continuous Posture   │ Microsoft Defender for Cloud (CSPM)          │
-└─────────────────────────┴──────────────────────────────────────────────┘
-```
+![Security Architecture](screenshots/azure-security.png)
 
 ![Security Architecture](screenshots/nsg-visio.png)
 
