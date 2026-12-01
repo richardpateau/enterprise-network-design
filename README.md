@@ -1,4 +1,4 @@
-#  Meridian Financial Services — Enterprise Network Design & Implementation
+#  Meridian Financial Services - Enterprise Network Design & Implementation
 
 ## Summary
 This repository represents a comprehensive, production-grade enterprise network design and implementation for "Meridian Financial Services," a fictional 500–2,000 user multi-site organization. 
@@ -25,35 +25,35 @@ The network is designed around a hierarchical model featuring a New York Headqua
 This repository is organized into functional domains. Click on any folder to view its dedicated documentation, architecture diagrams, and execution evidence.
 
 ### Network Infrastructure & Routing
-*   **[Routing](./Routing/)** — Multi-area OSPF, eBGP WAN redundancy (Local Preference/AS-Path), and HSRP gateway redundancy. Includes full configuration backups for all 5 sites and rigorous failover testing.
-*   **[Switching](./Switching/)** — Enterprise LAN design including VLAN segmentation, 802.1Q Trunking, STP/RPVST+, LACP EtherChannels, Port Security, and BPDU Guard.
-*   **[IPv6 (Dual-Stack)](./IPv6%20(Dual-Stack)/)** — Full dual-stack migration featuring OSPFv3, SLAAC, Stateful/Stateless DHCPv6, BGP IPv6 Address Families, and Layer 3 Rogue RA mitigation.
+*   **[Routing](./Routing/)** - Multi-area OSPF, eBGP WAN redundancy (Local Preference/AS-Path), and HSRP gateway redundancy. Includes full configuration backups for all 5 sites and rigorous failover testing.
+*   **[Switching](./Switching/)** - Enterprise LAN design including VLAN segmentation, 802.1Q Trunking, STP/RPVST+, LACP EtherChannels, Port Security, and BPDU Guard.
+*   **[IPv6 (Dual-Stack)](./IPv6%20(Dual-Stack)/)** - Full dual-stack migration featuring OSPFv3, SLAAC, Stateful/Stateless DHCPv6, BGP IPv6 Address Families, and Layer 3 Rogue RA mitigation.
 
 ### Security, Identity & Access
-*   **[Cisco-ASA-Firewall](./Cisco-ASA-Firewall/)** — Stateful firewall design with DMZ, NAT/PAT, High Availability (Active/Standby), and strict inter-zone security policies.
-*   **[Cisco-ISE](./Cisco-ISE/)** — Centralized Network Access Control (NAC). Includes Active Directory integration, 802.1X, TACACS+ for device administration, Guest Access, and MAC Authentication Bypass (MAB) profiling for IoT/Voice.
-*   **[Site-to-site-VPN](./Site-to-site-VPN/)** — Branch-to-HQ IPsec connectivity using IKEv2, ESP encryption, and interesting traffic ACLs.
-*   **[Remote-Access-VPN](./Remote-Access-VPN/)** — AnyConnect remote access integrated with Active Directory, certificate-based authentication, and split-tunneling policies.
+*   **[Cisco-ASA-Firewall](./Cisco-ASA-Firewall/)** - Stateful firewall design with DMZ, NAT/PAT, High Availability (Active/Standby), and strict inter-zone security policies.
+*   **[Cisco-ISE](./Cisco-ISE/)** - Centralized Network Access Control (NAC). Includes Active Directory integration, 802.1X, TACACS+ for device administration, Guest Access, and MAC Authentication Bypass (MAB) profiling for IoT/Voice.
+*   **[Site-to-site-VPN](./Site-to-site-VPN/)** - Branch-to-HQ IPsec connectivity using IKEv2, ESP encryption, and interesting traffic ACLs.
+*   **[Remote-Access-VPN](./Remote-Access-VPN/)** - AnyConnect remote access integrated with Active Directory, certificate-based authentication, and split-tunneling policies.
 
 ### Cloud & Hybrid Infrastructure
-*   **[Azure](./Azure/)** — 9-module hybrid cloud implementation. Covers VNet/Subnet design, Site-to-Site BGP VPN, NAT Gateway egress, NSGs, Azure Defender, BGP routing, monitoring, and geo-redundant backups.
-*   **[Windows](./Windows/)** — Enterprise Windows Server infrastructure including DHCP/DNS integration, Group Policy Objects (GPO), secure File Shares, NTP synchronization, and Microsoft 365/Entra ID integration.
+*   **[Azure](./Azure/)** - 9-module hybrid cloud implementation. Covers VNet/Subnet design, Site-to-Site BGP VPN, NAT Gateway egress, NSGs, Azure Defender, BGP routing, monitoring, and geo-redundant backups.
+*   **[Windows](./Windows/)** - Enterprise Windows Server infrastructure including DHCP/DNS integration, Group Policy Objects (GPO), secure File Shares, NTP synchronization, and Microsoft 365/Entra ID integration.
 
 ###  Wireless & Branch Access
-*   **[Cisco-WLC](./Cisco-WLC/)** — Centralized wireless controller design with Corporate (802.1X) and Guest (Captive Portal) SSIDs, integrated with ISE.
-*   **[Meraki](./Meraki/)** — Cloud-managed branch wireless deployment featuring dashboard configuration, VLAN mapping, and ISE RADIUS integration.
+*   **[Cisco-WLC](./Cisco-WLC/)** - Centralized wireless controller design with Corporate (802.1X) and Guest (Captive Portal) SSIDs, integrated with ISE.
+*   **[Meraki](./Meraki/)** - Cloud-managed branch wireless deployment featuring dashboard configuration, VLAN mapping, and ISE RADIUS integration.
 
 ### Observability & Monitoring
-*   **[PRTG-Monitoring](./PRTG-Monitoring/)** — SNMPv3 network monitoring with custom alerting thresholds, email notifications, and automated ticket generation.
-*   **[Splunk](./Splunk/)** — Centralized SIEM ingesting syslogs from routers, firewalls, and ISE to create Network Operations and Security dashboards.
-*   **[Grafana](./Grafana/)** — Advanced time-series monitoring using Telegraf and SNMP, featuring automated Ansible deployment of monitoring agents.
+*   **[PRTG-Monitoring](./PRTG-Monitoring/)** - SNMPv3 network monitoring with custom alerting thresholds, email notifications, and automated ticket generation.
+*   **[Splunk](./Splunk/)** - Centralized SIEM ingesting syslogs from routers, firewalls, and ISE to create Network Operations and Security dashboards.
+*   **[Grafana](./Grafana/)** - Advanced time-series monitoring using Telegraf and SNMP, featuring automated Ansible deployment of monitoring agents.
 
 ### Automation & DevOps
-*   **[Nautobot](./Nautobot/)** — Network Source of Truth (SOT) implementation featuring IPAM, device inventory, and API-driven automation. Includes `pynautobot` Python integration, Jinja2 template rendering, and dynamic inventory generation for Ansible.
-*   **[Automation](./Automation/)** — Python and Ansible automation pipelines. Includes ITSM-driven Jira provisioning, physical OS upgraders, GitHub Actions CI/CD pipelines, and Batfish pre-deployment mathematical modeling.
+*   **[Nautobot](./Nautobot/)** - Network Source of Truth (SOT) implementation featuring IPAM, device inventory, and API-driven automation. Includes `pynautobot` Python integration, Jinja2 template rendering, and dynamic inventory generation for Ansible.
+*   **[Automation](./Automation/)** - Python and Ansible automation pipelines. Includes ITSM-driven Jira provisioning, physical OS upgraders, GitHub Actions CI/CD pipelines, and Batfish pre-deployment mathematical modeling.
 
 ### Operations & Documentation
-* **[Documentation (Run Books & Change Management)](<./Documentation (Run Books & Change Management)/>)** — Standardized Change Requests (CR) and Run Books (RB) demonstrating enterprise operational procedures (e.g., OS Upgrades, SNMPv3 migration, 802.1X deployment).
+* **[Documentation (Run Books & Change Management)](<./Documentation (Run Books & Change Management)/>)** - Standardized Change Requests (CR) and Run Books (RB) demonstrating enterprise operational procedures (e.g., OS Upgrades, SNMPv3 migration, 802.1X deployment).
 
 ---
 
