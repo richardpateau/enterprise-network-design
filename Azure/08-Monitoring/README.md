@@ -2,7 +2,7 @@
 
 ## Summary
 
-To maintain enterprise service-level objectives (SLOs) and ensure the health of hybrid workloads, the `MERIDIAN-AZ-WEB01` application server is integrated with **Azure Monitor**. 
+To maintain the health of hybrid workloads, the `MERIDIAN-AZ-WEB01` application server is integrated with **Azure Monitor**. 
 
 Rather than relying solely on coarse hypervisor-level signals, the observability architecture leverages the **Azure Monitor Agent (AMA)** and **OpenTelemetry (OTel)** to stream high-resolution operating system counters, per-process telemetry, and storage performance metrics into a dedicated **Azure Monitor Workspace**. An automated metric alert suite—backed by an Azure Action Group—provides real-time incident detection and email notification for threshold breaches and availability drops.
 
