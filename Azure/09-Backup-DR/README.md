@@ -2,8 +2,6 @@
 
 Architecture, policy design, snapshot tiers, and empirical disaster recovery (DR) restore validation for the Meridian Financial Services hybrid cloud infrastructure.
 
----
-
 ## Summary
 
 To safeguard critical financial workloads against ransomware, data corruption, hardware failures, or accidental deletion, `MERIDIAN-AZ-WEB01` is protected using **Azure Backup** backed by a **Geo-Redundant Recovery Services Vault (`Meridian-AZ-RecoveryVault`)**.
