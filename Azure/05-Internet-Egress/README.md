@@ -102,6 +102,8 @@ Reading state information... Done
 20 packages can be upgraded. Run 'apt list --upgradable' to see them.
 ```
 
+![NAT Gateway Outbound IP](screenshots/sudo-atp-install-cli.png)
+
 ### Video Evidence
 
 Live recording demonstrating private SSH login over the site-to-site VPN and immediate execution of `sudo apt update` via the NAT Gateway:
