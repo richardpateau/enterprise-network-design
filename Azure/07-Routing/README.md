@@ -47,7 +47,7 @@ Before BGP can establish its TCP port 179 session, the ASA must know how to reac
 route AZURE-VPN 10.200.255.30 255.255.255.255 172.31.254.2 1
 ```
 
-Once this host route is installed, TCP 179 succeeds, the BGP peering establishes, and the full `/16` VNet prefix (`10.200.0.0/16`) is learned dynamically—allowing the previous manual static `/16` route to be decommissioned.
+Once this host route is installed, TCP 179 succeeds, the BGP peering establishes, and the full `/16` VNet prefix (`10.200.0.0/16`) is learned dynamically allowing the previous manual static `/16` route to be decommissioned.
 
 ![ASA Host Route for Azure BGP Peer](screenshots/fw1-sh-route-10.200.255.30.png)
 
@@ -55,7 +55,7 @@ Once this host route is installed, TCP 179 succeeds, the BGP peering establishes
 
 ## 1. Cisco ASA BGP Configuration & Local Routing Table
 
-### ASA BGP Daemon Configuration (`HQ-FW-1`)
+### ASA BGP Configuration (`HQ-FW-1`)
 
 The ASA originates the seven internal enterprise VLAN subnets and activates the neighbor relationship with the Azure gateway:
 
@@ -103,7 +103,7 @@ Neighbor        V    AS MsgRcvd MsgSent   TblVer  InQ OutQ Up/Down  State/PfxRcd
 10.200.255.30   4 65515     281     222       11    0    0 04:02:38 1
 ```
 
-![ASA Show BGP Summary](screenshots/fw1-sh-bgp-summary.png)
+![ASA Show BGP Summary](screenshots/fw-1-sh-bgp-summary.png)
 
 ---
 
