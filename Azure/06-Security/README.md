@@ -2,8 +2,6 @@
 
 Defense-in-depth architecture, Network Security Group (NSG) traffic enforcement, Trusted Launch hardware attestation, deletion guardrails, and Microsoft Defender for Cloud validation for the Meridian Azure environment.
 
----
-
 ## Summary
 
 The security architecture of the Meridian Financial Services Azure environment enforces a multi-layered **Defense-in-Depth** model spanning network isolation, compute hardware attestation, platform governance, and continuous posture monitoring:
